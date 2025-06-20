@@ -72,6 +72,12 @@ class MagGenApp {
         this.setupContextMenu();
     }
 
+    setupGridSize() {
+        const gridSizeInput = document.getElementById('gridSize');
+        const gridSize = parseInt(gridSizeInput.value);
+        this.setGridSize(gridSize);
+    }
+
     setupModalControls() {
         // AI Modal
         const aiModal = document.getElementById('aiModal');
@@ -1427,4 +1433,3 @@ const app = new MagGenApp();
 
 // Make app globally available for onclick handlers
 window.app = app;
-
