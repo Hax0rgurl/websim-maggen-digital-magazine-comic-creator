@@ -159,6 +159,7 @@ body {
     border-right: 1px solid var(--border-color);
     padding: 1rem;
     overflow-y: auto;
+    max-height: calc(100vh - 80px);
 }
 
 .sidebar h3 {
@@ -211,6 +212,9 @@ body {
     margin-bottom: 0.5rem;
     font-weight: 500;
     font-size: 0.875rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .setting-group select,
@@ -220,6 +224,8 @@ body {
     padding: 0.5rem;
     border: 1px solid var(--border-color);
     border-radius: var(--radius);
+    font-size: 0.875rem;
+    background: var(--bg-color);
 }
 
 .setting-group input[type="color"] {
@@ -636,10 +642,16 @@ body {
 @media (max-width: 1200px) {
     .sidebar {
         width: 250px;
+        font-size: 0.875rem;
     }
     
     .properties-panel {
         width: 250px;
+    }
+    
+    .tool-btn {
+        font-size: 0.875rem;
+        padding: 0.625rem;
     }
 }
 
@@ -750,4 +762,3 @@ body {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
-

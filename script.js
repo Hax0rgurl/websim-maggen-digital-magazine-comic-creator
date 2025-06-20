@@ -14,7 +14,12 @@ class MagGenApp {
     init() {
         this.setupEventListeners();
         this.createInitialPage();
-        this.setupGridSize();
+        // Ensure DOM is ready before setting up grid size
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', () => this.setupGridSize());
+        } else {
+            this.setupGridSize();
+        }
     }
 
     setupEventListeners() {
